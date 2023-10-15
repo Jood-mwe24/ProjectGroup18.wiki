@@ -43,6 +43,8 @@ After implementing the previous steps you will have your EHR created in the syst
 After entering the correct information. A page like this will appear in you screen 
 
 
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/Home%20page.png)
+
 # view own EHR 
 
 # add permission 
