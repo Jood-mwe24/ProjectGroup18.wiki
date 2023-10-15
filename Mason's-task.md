@@ -11,8 +11,13 @@ you need your National ID number and your password.
 1. open the application app.
 2. inter your National ID number.
 3. inter your password.
+
+This what the page would look like after entering the information 
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/interface.png)
+
 ### result 
-your account will be open.
+your account will be open. 
 ### example 
 
 | what you see  | what you need to put |
