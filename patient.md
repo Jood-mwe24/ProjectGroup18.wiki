@@ -4,14 +4,15 @@
 
 This Task will allow you to create EHR for your self to make it easy transferring data between hospitals.
 
-### prerequisies
+### prerequiestes 
+
 patient information : 
-1 - Name
-2 - National ID number
-4 - Phone number
-5 - email
-6 - password
-7 - Account in Mason 
+1.Name
+2.National ID number
+3.Phone number
+4.email
+5.password
+6.Account in Mason 
 
 ### steps
 1. open the Log in page .
