@@ -1,6 +1,6 @@
 # Table Of Content 
 
-[Doctor](#Doctor)
+[Doctor](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor)
 [Nurse](#Nurse)
 [Pharmacist](#Pharmacist)
 [Radiologist](#Radiologist)
