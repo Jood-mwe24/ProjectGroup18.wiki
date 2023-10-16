@@ -1,18 +1,17 @@
 
 
-###
-summary
+### summary
 This task will help you to view the medicine to the patient .
 
 
 
 
-###Rerequisites
+### Rerequisites
 You will need to log in from the home page as well as the patient's EHR number.
 
 
 
-###Steps 
+### Steps 
 1. Open the home page of the pharmacy system
 
 2. Click on the "Sign In" button located at the top right corner of the page
@@ -31,9 +30,9 @@ history
 
 
 
-###result
+### result
 The pharmacist is able to view the patient's prescribed medications and provide accurate information and instructions regarding their usage.
 
 
 
-###example
+### example
