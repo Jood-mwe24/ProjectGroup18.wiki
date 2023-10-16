@@ -1,6 +1,3 @@
-# log in 
-# view EHR data
-
 # Log in
 (if you have an account) 
 ### Summary
