@@ -11,7 +11,7 @@ you need your National ID number and your password.
 
 This what the page would look like after entering the information 
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/interface.png)
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/mason.jpg)
 
 ### result 
 your account will be open. 
