@@ -6,7 +6,7 @@ This task will help you to view the medicine to the patient .
 
 
 
-###Rerequisites 
+###Rerequisites
 You will need to log in from the home page as well as the patient's EHR number.
 
 
