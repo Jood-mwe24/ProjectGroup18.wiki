@@ -11,3 +11,9 @@
 [Laboratory Specialist ](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Laboratory-specialist)
 
 [Patient](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient)
+
+Glossary 
+
+FAQ
+
+Contact us 
