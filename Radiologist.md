@@ -14,5 +14,5 @@ the radiologist needs the patient ID number, the date of the radiology, the radi
 ### result
 the radiology of the patient will be in his file.
 ### example
-((here image))
-this image shows the interface of how the radiologist can add a radiology.
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/addRadiology.jpg)
+this image shows and explain the interface of how the radiologist can add a radiology.
