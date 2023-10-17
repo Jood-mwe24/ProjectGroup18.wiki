@@ -66,7 +66,7 @@ You will need to log in from the homepage as well as the patient's electronic me
 6. Add the medication for the patient.
 
 
-###Result
+### Result
 The pharmacist can add medication for the patient and provide accurate information and instructions on how to use it.
 
 ### example
