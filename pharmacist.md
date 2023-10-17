@@ -38,3 +38,35 @@ The pharmacist is able to view the patient's prescribed medications and provide 
 
 
 ### example
+
+
+
+
+# add medicine
+
+### summary
+This task will help you add medication for the patient.
+
+
+### Requirements
+You will need to log in from the homepage as well as the patient's electronic medical record number.
+
+
+### Steps
+1. Open the pharmacy system's homepage. 
+
+2. Click on the "Login" button located in the top right corner of the page.
+
+3. Enter your username and password to log in to the pharmacy system.
+
+4. Once logged in, go to the "Search for Patients" section.
+
+5. Enter the patient's electronic medical record number in the search field and click on the "Search" button.
+
+6. Add the medication for the patient.
+
+
+###Result
+The pharmacist can add medication for the patient and provide accurate information and instructions on how to use it.
+
+### example
