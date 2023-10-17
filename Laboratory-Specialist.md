@@ -1,2 +1,35 @@
 # view laboratory  test
+
+### summary This task will help you submit the practical test to the patient 
+
+
+### requirements
+You will need to log in from the home page as well as the patient's health record number.
+
+
+### steps
+1. Open the home page of the Laboratory system .
+
+2. Click on the “Sign in” button located in the right corner of the page .
+
+3. Enter your username and password to log in.
+
+4. Once logged in, go to the “Patient Search” section.
+
+5. Enter the patient’s electronic health number in the  “Search”.
+
+6. Choose to display Practical data.
+
+7. The Laboratory Test view interface will be displayed.
+
+### result
+The doctor can check the patient's laboratory test data with the exact information used.
+
+
+### example
+
+
+
+
+
 # add laboratory test data
