@@ -16,7 +16,7 @@ You will need to log in from the home page as well as the patient's EHR number.
 ### Steps 
 1. Open the home page of the pharmacy system
 
-2. Click on the "Sign In" button located at the top right corner of the page
+2. Click the "Sign in" button in the middle of the page .
 
 3. Enter your username and password to login to the pharmacy system
 
@@ -55,7 +55,7 @@ You will need to log in from the homepage as well as the patient's electronic me
 ### Steps
 1. Open the pharmacy system's homepage. 
 
-2. Click on the "Login" button located in the top right corner of the page.
+2. Click the "Sign in" button in the middle of the page.
 
 3. Enter your username and password to log in to the pharmacy system.
 
