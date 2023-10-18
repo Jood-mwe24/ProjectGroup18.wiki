@@ -16,7 +16,8 @@ You will need to log in from the home page as well as the patient's health recor
 
 4. Once logged in, go to the “Patient Search” section.
 
-5. Enter the patient’s electronic health number in the  “Search”.
+5. Enter the patient's EHR number in the search field and click on the "Search" 
+button.
 
 6. Choose to display Practical data.
 
@@ -49,7 +50,8 @@ You will need to log in from the home page as well as the patient's health recor
 
 4. Once logged in, go to the “Patient Search” section.
 
-5. Enter the patient’s electronic health number in the  “Search”.
+5. Enter the patient's EHR number in the search field and click on the "Search" 
+button .
 
 6. Choose Add Process Test Data
 
