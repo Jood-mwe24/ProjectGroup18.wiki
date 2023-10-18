@@ -40,7 +40,7 @@ The pharmacist is able to view the patient's prescribed medications and provide 
 ### example
 
 
-!
+
 
 # add medicine
 
