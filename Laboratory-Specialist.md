@@ -10,7 +10,7 @@ You will need to log in from the home page as well as the patient's health recor
 ### steps
 1. Open the home page of the Laboratory system .
 
-2. Click on the “Sign in” button located in the right corner of the page .
+2. Click the "Sign in" button in the middle of the page .
 
 3. Enter your username and password to log in.
 
@@ -44,7 +44,7 @@ You will need to log in from the home page as well as the patient's health recor
 ### steps
 1. Open the home page of the Laboratory system .
 
-2. Click on the “Sign in” button located in the right corner of the page .
+2. Click the "Sign in" button in the middle of the page .
 
 3. Enter your username and password to log in.
 
