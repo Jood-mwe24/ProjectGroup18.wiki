@@ -94,6 +94,8 @@ The pharmacist can add medication for the patient and provide accurate informati
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/80FD08F8-758F-4A3D-86A7-31FDC85C78B6.jpeg)
 
 
-
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/1D3D556B-7670-4462-9B80-1FA9E96A22B9.jpeg)
+
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/5BB4C56D-A4A1-432D-AE16-28162770CBA1.jpeg)
 
