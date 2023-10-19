@@ -46,6 +46,9 @@ The pharmacist is able to view the patient's prescribed medications and provide 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/21425796-2F32-4237-98CB-9213A5FD1421.jpeg)
 
 
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/80FD08F8-758F-4A3D-86A7-31FDC85C78B6.jpeg)
+
 # add medicine
 
 ### summary
@@ -74,3 +77,12 @@ You will need to log in from the homepage as well as the patient's electronic me
 The pharmacist can add medication for the patient and provide accurate information and instructions on how to use it.
 
 ### example
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/1EF6405B-C1EF-4692-9380-654CFD5AED62.jpeg)
+
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/21425796-2F32-4237-98CB-9213A5FD1421.jpeg)
+
+
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/80FD08F8-758F-4A3D-86A7-31FDC85C78B6.jpeg)
