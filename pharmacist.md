@@ -46,12 +46,14 @@ The pharmacist is able to view the patient's prescribed medications and provide 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/21425796-2F32-4237-98CB-9213A5FD1421.jpeg)
 
 
-
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/80FD08F8-758F-4A3D-86A7-31FDC85C78B6.jpeg)
 
 
-
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/FC7608D9-7483-4585-B042-7DC58AE4373A.jpeg)
+
+
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/FC7AA325-C53A-4E76-A6C2-39082338804F.jpeg)
 
 
 # add medicine
