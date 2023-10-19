@@ -30,6 +30,8 @@ The doctor can check the patient's laboratory test data with the exact informati
 ### example
 
 
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/DDBFA409-8C99-4967-B26B-6A59E593602D.jpeg)
+
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/21425796-2F32-4237-98CB-9213A5FD1421.jpeg)
 
@@ -69,6 +71,8 @@ The doctor can add  the patient's laboratory test data with the exact informatio
 
 ### example
 
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/DDBFA409-8C99-4967-B26B-6A59E593602D.jpeg)
 
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/21425796-2F32-4237-98CB-9213A5FD1421.jpeg)
