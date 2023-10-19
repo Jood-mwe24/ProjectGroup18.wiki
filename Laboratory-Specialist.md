@@ -89,5 +89,7 @@ The doctor can add  the patient's laboratory test data with the exact informatio
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/80FD08F8-758F-4A3D-86A7-31FDC85C78B6.jpeg)
 
 
-![](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/5CB06DB0-CC2B-4C65-B9A5-38A40401ACE0.jpeg)
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/5CB06DB0-CC2B-4C65-B9A5-38A40401ACE0.jpeg)
+
+
 
