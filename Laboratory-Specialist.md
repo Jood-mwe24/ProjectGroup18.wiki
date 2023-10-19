@@ -40,6 +40,10 @@ The doctor can check the patient's laboratory test data with the exact informati
 
 
 
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/61FAD50B-143B-449E-AC6B-D10C2184075A.jpeg)
+
+
+
 
 
 # add laboratory test data
