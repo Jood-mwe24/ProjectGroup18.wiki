@@ -40,6 +40,8 @@ The pharmacist is able to view the patient's prescribed medications and provide 
 ### example
 
 
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/1EF6405B-C1EF-4692-9380-654CFD5AED62.jpeg)
+
 
 
 # add medicine
