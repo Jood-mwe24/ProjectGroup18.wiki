@@ -65,20 +65,4 @@ The doctor can add  the patient's laboratory test data with the exact informatio
 
 ### example
 
-
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/DDBFA409-8C99-4967-B26B-6A59E593602D.jpeg)
-
-
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/21425796-2F32-4237-98CB-9213A5FD1421.jpeg)
-
-
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/80FD08F8-758F-4A3D-86A7-31FDC85C78B6.jpeg)
-
-
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/5CB06DB0-CC2B-4C65-B9A5-38A40401ACE0.jpeg)
-
-
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/5788AE14-0216-4212-BA28-87C6042C19ED.jpeg)
-
-
-
+(add laboratory)
