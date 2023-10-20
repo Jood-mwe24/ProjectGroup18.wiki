@@ -1,7 +1,7 @@
-## view EHR medical data
+## view EHR medical data and vital signs
 
 ### summary 
-this task shows how a Nurse will view a patient’s medical data. 
+this task shows how a Nurse will view a patient’s medical data and vital signs. 
 
 ### requirements
 You will need to log in from the home page as well as the healthcare provider.
@@ -29,10 +29,10 @@ The Nurse can check the patient’s medical data with the exact information used
 
 ### example
 
-# add medical data
+# add medical data and vital signs data
 
 ### summary 
-This task will help you add the practical medical data to the patient 
+This task will help you add the practical medical data and vital signs data to the patient 
 
 ### requirements
 You will need to log in from the home page as well as the healthcare provider.
@@ -58,7 +58,6 @@ The Nurse can add  the patient's medical data with the exact information used.
 ### example
 
 
-# view vital signs
 
 
-# add vital signs data
+
