@@ -29,6 +29,7 @@ The doctor can check the patient's laboratory test data with the exact informati
 
 ### example
 
+(view laboratory )
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/C7E349B9-396A-43ED-BF64-492E410CA39A.jpeg)
 
