@@ -4,7 +4,9 @@
 this task shows how a doctor will view a patient’s medical data. 
 
 ### requirements
-You will need to log in from the home page as well as the healthcare provider.
+1. The healthcare provider (The doctor) log in data 
+2. The patient ID number you need to view data for
+
 
 
 ### steps
@@ -41,8 +43,9 @@ The doctor can check the patient’s medical data with the exact information use
 This task will help you add the practical medical data to the patient 
 
 ### requirements
-You will need to log in from the home page as well as the Doctor
-### steps
+1. The healthcare provider (The doctor) log in data 
+2. The patient ID number you need to view data for
+
 1. Open the home page of the Doctor system .
 
 2. Click the "Sign in" button in the middle of the page .
