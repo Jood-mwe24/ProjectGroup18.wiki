@@ -28,6 +28,10 @@ The doctor can check the patient’s medical data with the exact information use
 
 
 ### example
+image 
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/21425796-2F32-4237-98CB-9213A5FD1421.jpeg)
+
 
 # add medical data
 
