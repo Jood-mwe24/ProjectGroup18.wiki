@@ -28,6 +28,8 @@ The Nurse can check the patient’s medical data and vital signs with the exact 
 
 
 ### example
+![image](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/3cc067f1-ee42-45cc-b10e-35df9f15641c)
+
 
 # add medical data and vital signs data
 
