@@ -1,9 +1,1 @@
-Contact details :
-
-Contact Jood 
-
-Contact Aisha
-
-Contact Jumanah
-
-Contact Lama [
+[ Glossary ](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Glossary)
