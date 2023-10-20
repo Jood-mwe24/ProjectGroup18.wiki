@@ -56,6 +56,8 @@ The pharmacist is able to view the patient's prescribed medications and provide 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/FC7AA325-C53A-4E76-A6C2-39082338804F.jpeg)
 
 
+ ###Through these steps, you can search for the patient and review the results
+
 # add medicine
 
 ### summary
