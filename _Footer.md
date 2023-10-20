@@ -1,0 +1,1 @@
+[Glossary](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Glossary)
