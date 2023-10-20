@@ -14,17 +14,17 @@ You will need to log in from the home page as well as the healthcare provider.
 
 3. Enter your username and password to log in.
 
-4. Once logged in, go to the “patient’s medical data Search” section.
+4. Once logged in, go to the “patient’s medical data and vital signs Search” section.
 
 5. Enter the patient's EHR number in the search field and click on the "Search" 
 button.
 
 6. Choose to display Practical data.
 
-7. patient’s medical data view interface will be displayed.
+7. patient’s medical and vital signs data view interface will be displayed.
 
 ### result
-The Nurse can check the patient’s medical data with the exact information used.
+The Nurse can check the patient’s medical data and vital signs with the exact information used.
 
 
 ### example
@@ -48,12 +48,12 @@ You will need to log in from the home page as well as the healthcare provider.
 5. Enter the patient's EHR number in the search field and click on the "Search" 
 button .
 
-6. Choose Add Process medical Data
+6. Choose Add Process medical Data and vital signs.
 
-7. The medical data add interface will be displayed.
+7. The medical data and vital signs add interface will be displayed.
 
 ### result
-The Nurse can add  the patient's medical data with the exact information used.
+The Nurse can add  the patient's medical data and vital signs with the exact information used.
 
 ### example
 
