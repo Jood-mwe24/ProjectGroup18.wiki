@@ -66,3 +66,7 @@ The doctor can add  the patient's laboratory test data with the exact informatio
 ### example
 
 (add laboratory)
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/B7723E59-3B0F-43B8-AC25-EEA42D2A9940.jpeg)
+
+Through these steps, you can search for the patient and laboratory diagnosis of the patient .
