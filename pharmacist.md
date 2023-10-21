@@ -67,7 +67,21 @@ You will need to log in from the homepage as well as the patient's electronic me
 (Add pharmacist)
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/pad.png)
 
+1.Choose your healthcare provider on the first screen.
 
+
+2. Enter your username and password to log in to the pharmacy system.
+
+
+3. Go to the “Patients Search” section.
+ Enter the EHR number in the search, then press “Search”
+button.
+
+
+4. Choose the add.
+
+
+5. It add the patient's information system, including his medications.
 
 ### Result
 The pharmacist can add medication for the patient and provide accurate information and instructions on how to use it.
