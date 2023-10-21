@@ -6,7 +6,8 @@
 this task shows how a doctor will view a patient’s medical data. 
 
 ### requirements
-1. you need your national ID number and your password.
+1. you need your national ID number and your password, ( you can find the steps for how to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
+
 2. The patient ID number you need to view data for.
 
 
@@ -47,7 +48,8 @@ The doctor can check the patient’s medical data with the exact information use
 This task will help you add the practical medical data to the patient 
 
 ### requirements
-1. you need your national ID number and your password.
+1. you need your national ID number and your password, ( you can find the steps for how to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
+
 2. The patient ID number you need to view data for.
 
 ### Steps
