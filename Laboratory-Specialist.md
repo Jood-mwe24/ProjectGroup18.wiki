@@ -86,11 +86,11 @@ This task will help you add the laboratory.
 | what you will see | how you enter |
 | ------------- | ------------- |
 | doctor name | asrar aljuhani |
-| Patient name| Ahmed Omar     |
+| Patient name| Sara saad    |
 |Description| Vitamin D |
-| Patient's age | 42 years old |
-|the weight|70 Kg|
-| height|170 cm|
+| Patient's age | 33years old |
+|the weight|50Kg|
+| height|160cm|
 | add| (click at the bottom add) |
-| result| Normal  |
+| result|low |
 |  image |   image | (upload the image of the laboratory )  |   
