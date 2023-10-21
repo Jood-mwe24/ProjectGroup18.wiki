@@ -3,12 +3,12 @@
 # view laboratory  test
 
 ### summary 
-This task will help you view the practical test to the patient 
+
+This task will help you view the laboratory
 
 ### requirements
 
-1. Pharmacist 
-Laboratory specialist need to have an account and be logged in ( you can find the steps for how to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
+1.Laboratory specialist need to have an account and be logged in ( you can find the steps for how to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
 
 2. Patient's Personal National ID
 
@@ -39,7 +39,7 @@ The laboratory doctor can view the results.
 # add laboratory test data
 
 ### summary 
-This task will help you add the practical test to the patient 
+This task will help you add the laboratory.
 
 ### requirements
 You will need to log in from the home page as well as the patient's health record number
