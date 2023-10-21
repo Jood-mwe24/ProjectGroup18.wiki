@@ -62,10 +62,13 @@ The pharmacist can view the patient's treatment.
 This task will help you add medication for the patient.
 
 
-### Requirements
+### prerequisites
 
-You will need to log in from the home page, and the patient's ID number.
+[prerequisites](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist#prerequisites)
 
+This task's prerequisites is the same as the previous task 
+
+please enter on prerequisites on the top to display it 
 
 ### Steps
 
