@@ -30,6 +30,8 @@ The Nurse can check the patient’s medical data and vital signs with the exact 
 
 
 ### example
+
+(view medical data and vital signs )
 ![WhatsApp Image 2023-10-21 at 15 02 46_2d5f4770](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/051b7898-1713-4255-8a4c-f42838dfed6d)
 
 
@@ -61,6 +63,7 @@ button .
 The Nurse can add  the patient's medical data and vital signs with the exact information used.
 
 ### example
+(add medical data and vital signs )
 
 ![WhatsApp Image 2023-10-21 at 15 02 44_a43d11d1](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/34ca97e9-c054-4bc6-9ef7-25895972867a)
 
