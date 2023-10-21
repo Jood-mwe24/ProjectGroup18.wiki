@@ -19,7 +19,9 @@ This task will help you to view the medicine that the patient takes.
 
 ### Steps 
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/39EE2AE0-B059-4EF5-B40A-37E5E9DA2A92.jpeg)
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/319D27E8-5D4D-4AB2-A8A5-F66F79C30D67.jpeg)
+
+
 
 This image explains the steps that the pharmacist follows to view the medicine
 
@@ -30,11 +32,11 @@ button (image 2).
 
 4. Choose the view bottom (image 3).
 
-5. View patient information and treatment(image 3).
+5. View patient information and Medicine(image 3).
 
 ### result
 
-The pharmacist can view the patient's treatment.
+The pharmacist can view the patient's Medicine.
 
 ### example
 
