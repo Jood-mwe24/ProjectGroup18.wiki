@@ -69,7 +69,10 @@ You will need to log in from the homepage as well as the patient's electronic me
 
 ### Steps
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/pad.png)
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/9BAA3BD6-E868-4499-88DF-B01751D8A108.jpeg)
+
+These pictures explain the steps for add  to the pharmacist
 
 1. Start from the home page interface .
 
