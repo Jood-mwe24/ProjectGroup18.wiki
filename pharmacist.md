@@ -10,8 +10,10 @@ This task will help you to view the medicine of the patient.
 
 
 ### Prerequisites
-You will need to log in from the home page, and the patient's ID number.
 
+1. Pharmacist need to have an account and be logged in ( you can find the steps for how to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
+
+2. Patient's Personal National ID
 
 
 ### Steps 
