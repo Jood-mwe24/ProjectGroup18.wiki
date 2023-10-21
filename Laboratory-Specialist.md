@@ -42,7 +42,7 @@ The laboratory doctor can view the results.
 |the weight|70 kg|
 | height|170 Cm|
 | view| (click at the bottom view) |
-| result| Normal  |
+| result| 63.4-Normal  |
 
 
 
@@ -92,5 +92,5 @@ This task will help you add the laboratory.
 |the weight|50Kg|
 | height|160cm|
 | add| (click at the bottom add) |
-| result|low |
+| result|23-low |
 |  image |   image | (upload the image of the laboratory )  |   
