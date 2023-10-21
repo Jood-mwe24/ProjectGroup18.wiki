@@ -36,10 +36,10 @@ You will need to log in from the home page, and the patient's ID number.
 button (image 3).
 
 
-4. Choose the view (image 4).
+4. Choose the view bottom (image 4).
 
 
-5. View patient information and treatment(image 5).
+5. View patient information and Medicine(image 5).
 
 ### result
 
