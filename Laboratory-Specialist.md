@@ -4,8 +4,7 @@
 This task will help you view the practical test to the patient 
 
 ### requirements
-You will need to log in from the home page as well as the patient's health record number.
-
+You will need to log in from the home page, and the patient's ID number.
 
 ### steps
 
