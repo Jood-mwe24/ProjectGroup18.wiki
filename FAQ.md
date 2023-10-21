@@ -2,7 +2,7 @@
 
 
 ### Who uses this application?
-- All hospital employees in addition to patients .
+ All hospital employees in addition to patients .
 
 ### How can I get the contact numbers for the Ministry of Health directorates?
 
