@@ -42,11 +42,11 @@ button (image 3).
 4. Choose the view bottom (image 4).
 
 
-5. View patient information and Medicine(image 5).
+5. View patient information and treatment(image 5).
 
 ### result
 
-The pharmacist can view the patient's Medicine .
+The pharmacist can view the patient's treatment.
 
 ### example
 
@@ -88,11 +88,11 @@ You will need to log in from the home page, and the patient's ID number.
 2. Choose the add bottom (image 1)
 
 
-3. add patient Medicine(image 2)
+3. add patient treatment(image 2)
 
 ### Result
 
-The pharmacist can add the patient's Medicine .
+The pharmacist can add the patient's treatment .
 
 ### example
 
