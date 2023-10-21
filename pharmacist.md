@@ -16,7 +16,9 @@ You will need to log in from the home page, and the patient's ID number.
 ### Steps 
 
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/2C31EF06-9CCE-490E-B2C3-0B34E540F463.jpeg)
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/FA085413-3472-4ADA-90E4-49F2C23F0207.jpeg)
+
 
 (These pictures explain the steps for presentation to the pharmacist )
 
