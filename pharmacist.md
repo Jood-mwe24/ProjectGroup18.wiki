@@ -78,10 +78,10 @@ These pictures explain the steps for add  to the pharmacist
 
 1. Follow the 1st and 2nd 3nd steps of the previous task (view pharmacist) Click here for steps
 
-2. Choose the add.
+2. Choose the add (image 1)
 
 
-3. It add the patient's information system, including his medications.
+3. It add the patient's information system, including his medications(image 2)
 
 ### Result
 The pharmacist can add medication for the patient and provide accurate information and instructions on how to use it.
