@@ -19,15 +19,9 @@ This task will help you to view the medicine that the patient takes.
 
 ### Steps 
 
-
-
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/39EE2AE0-B059-4EF5-B40A-37E5E9DA2A92.jpeg)
 
-
-
 This image explains the steps that the pharmacist follows to view the medicine
-
-
 
 1. After logging in the "Patient Search" Screen will display ( image 1 )
 
@@ -51,9 +45,6 @@ The pharmacist can view the patient's treatment.
 |Description| blood pressure |
 | Patient's age | 42 years old |
 | view | (click at the bottom view ) |
-
- 
-
 
 # Add medicine
 
