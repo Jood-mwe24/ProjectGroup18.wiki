@@ -23,7 +23,7 @@ button (image 3).
 
 4. Choose the view (image 4).
 
-5.
+5. View the patient information system including patient analyzes (image 5)
 
 ### result
 The doctor can check the patient's laboratory test data with the exact information used.
