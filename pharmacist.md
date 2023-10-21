@@ -44,11 +44,11 @@ The pharmacist is able to view the patient's prescribed medications and provide 
 
 | what you will see | how you enter |
 | ------------- | ------------- |
-| date | 2021-3-30 |
 | doctor name | asrar aljuhani |
+| Patient name| Ahmed Omar     |
 |Description| blood pressure |
-| state | accepted |
-| add | (click at the bottom add) |
+| Patient's age | 42 years old |
+| view | (click at the bottom view ) |
 
  
 
