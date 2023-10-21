@@ -1,5 +1,5 @@
-EHR
+EHR : **Electric Health Record** an electronic version of a patients medical history.
 
-PNID
+PNID : 
 
 Home Page
