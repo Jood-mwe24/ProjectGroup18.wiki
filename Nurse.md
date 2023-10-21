@@ -60,7 +60,14 @@ The Nurse can add  the patient's medical data and vital signs with the exact inf
 
 ### example
 
-
+| what you will see | how you enter |
+| ------------- | ------------- |
+| doctor name | Sara Ahmed |
+| password | ********* |
+|Authenticator | **** |
+| patient PNID | 1112233964 |
+| add | (click at the bottom add) |
+| Type of medical data and vital signs | Claims data. |
 
 
 
