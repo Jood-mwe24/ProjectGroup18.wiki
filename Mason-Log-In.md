@@ -1,3 +1,11 @@
+# Entry Page 
+
+The first page will be displayed is a page that contains two icons :
+1. The one on the left leads to the patient log in page ( 1 )
+2. The one on the right leads to the healthcare providers log in page ( 2 )
+
+
+
 # Log in
 (if you have an account) 
 ### Summary
