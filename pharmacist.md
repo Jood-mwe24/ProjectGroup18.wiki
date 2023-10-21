@@ -59,17 +59,9 @@ You will need to log in from the homepage as well as the patient's electronic me
 
 
 ### Steps
-For Step 1 and 2 you must follow step 1 and 2 as well in the previous section ( View medicine ) 
-[click for the previous section](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist)
 
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/pad.png)
 
-3. Once logged in, go to the "Search for Patients" section. 
-
-4. Enter the patient's electronic medical record number in the search field and click on the "Search" button.( image 1 )
-
-5. Select "Add the medication for the patient " to be able to add ( image 2 )
-
-6. In the next page, you would be able to see the patient information and add the treatment for him ( image 3 )
 
 
 ### Result
@@ -77,10 +69,6 @@ The pharmacist can add medication for the patient and provide accurate informati
 
 ### example
 
-(Add medicine)
 
 
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/pad.png)
-
-Through these steps you can search for the patient and  add pharmacy results.
