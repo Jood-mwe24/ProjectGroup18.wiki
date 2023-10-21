@@ -1,10 +1,11 @@
 [review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki)
 
-# view medicine
+# View medicine
 
 
 ### summary
-This task will help you to view the medicine of the patient.
+
+This task will help you to view the medicine that the patient takes.
 
 
 
@@ -20,13 +21,11 @@ This task will help you to view the medicine of the patient.
 
 
 
-
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/39EE2AE0-B059-4EF5-B40A-37E5E9DA2A92.jpeg)
 
 
 
-These pictures explain the steps for presentation to the pharmacist 
-
+This image explains the steps that the pharmacist follows to view the medicine
 
 
 
@@ -56,10 +55,11 @@ The pharmacist can view the patient's treatment.
  
 
 
-# add medicine
+# Add medicine
 
 ### summary
-This task will help you add medication for the patient.
+
+This task will allow the pharmacist to add medication for the patient.
 
 
 ### prerequisites
@@ -70,21 +70,17 @@ This task's prerequisites is the same as the previous task
 
 please enter on prerequisites on the top to display it 
 
+
 ### Steps
-
-
 
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/BD1DC7E9-7345-4B35-A79C-47C938E7FAEF.jpeg)
 
+These pictures explain the steps for adding a medicine for the patient  
 
-
-(These pictures explain the steps for add  to the pharmacist)
-
-1. Follow the 1st and 2nd 3nd steps of the previous task (view pharmacist) [Click here for steps](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist#steps)
+1. Follow the 1st, 2nd and 3nd steps of the previous task (view pharmacist) [Click here for steps](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist#steps)
 
 2. Choose the add bottom (image 1)
-
 
 3. add patient treatment(image 2)
 
