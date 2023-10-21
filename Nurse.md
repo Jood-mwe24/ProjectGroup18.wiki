@@ -4,7 +4,9 @@
 this task shows how a Nurse will view a patient’s medical data and vital signs. 
 
 ### requirements
-You will need to log in from the home page as well as the healthcare provider.
+1. The healthcare provider (The nurce) log in data. 
+2. The patient ID number you need to view data and vital signs for.
+
 
 
 ### steps
@@ -37,7 +39,8 @@ The Nurse can check the patient’s medical data and vital signs with the exact 
 This task will help you add the practical medical data and vital signs data to the patient 
 
 ### requirements
-You will need to log in from the home page as well as the healthcare provider.
+1. The healthcare provider (The nurce) log in data. 
+2. The patient ID number you need to add data and vital signs for.
 ### steps
 1. Open the home page of the healthcare provider system .
 
