@@ -1,6 +1,6 @@
 [review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki)
 
-**To Contact us please press on one of emails below **
+To Contact us please press on one of emails below 
 
 ### [contact Jood ](mailto:s443008678@st.uqu.edu.sa)
 
