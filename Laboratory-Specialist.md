@@ -15,8 +15,8 @@ Laboratory specialist need to have an account and be logged in ( you can find th
 
 ### Steps 
 
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/92CD76D7-41C2-4807-B33D-478F7AA4E987.jpeg)
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/53FDEFDC-9F55-4A5A-AAD4-42883F1B3DE1.jpeg)
 
 1. Start from the home page interface (image 1).
 
