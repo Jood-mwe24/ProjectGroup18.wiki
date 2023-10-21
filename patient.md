@@ -16,7 +16,7 @@ your account will be open.
 | what you see  | what you need to put |
 | ------------- | ------------- |
 | ID number  | 1122168709 |
-| password  | Laa123  |
+| password  | **********  |
 
 
 
