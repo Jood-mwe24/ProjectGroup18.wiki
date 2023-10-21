@@ -68,7 +68,9 @@ please enter on prerequisites on the top to display it
 
 
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/7902D796-9D34-4CBC-B97D-FB8F3EF0F52C.jpeg)
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/E6690B62-C997-4038-A196-96A9DC1A21AA.jpeg)
+
 
 
 These pictures explain the steps for adding a medicine for the patient  
