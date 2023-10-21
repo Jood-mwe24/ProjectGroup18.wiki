@@ -17,21 +17,15 @@ Laboratory specialist need to have an account and be logged in ( you can find th
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/92CD76D7-41C2-4807-B33D-478F7AA4E987.jpeg)
 
+1. After logging in the "Patient Search" Screen will display ( image 1 )
 
-1. Start from the home page interface (image 1).
+3.  Enter the ID number of the the patient the search, then press “Search” 
+button (image 2).
 
+4. Choose the view bottom (image 3).
 
-2. Enter your username and password to log in to the pharmacy system (image 2).
+5. View patient information(image 3).
 
-
-3. Go to the “Patients Search” section.
- Enter the ID number of the the patient the search, then press “Search”
-button (image 3).
-
-
-4. Choose the view (image 4).
-
-5. View the patient information system including patient analyzes (image 5)
 
 ### result
 The doctor can check the patient's laboratory test data with the exact information used.
