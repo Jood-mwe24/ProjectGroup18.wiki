@@ -28,8 +28,8 @@ button (image 2).
 
 
 ### result
-The doctor can check the patient's laboratory test data with the exact information used.
 
+The laboratory doctor can view the results.
 
 ### example
 
