@@ -9,8 +9,7 @@ The first page will be displayed is a page that contains two icons :
 
 This image shows the first page that will be displayed for the user.
 
-# Log in
-(if you have an account) 
+##  Log in (if you have an account) 
 ### Summary
 this task will help you to get your information.
 ### Prerequisites
@@ -20,10 +19,7 @@ you need your National ID number and your password.
 2. inter your National ID number.
 3. inter your password.
 
-This what the page would look like after entering the information 
-
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/mason.jpg)
-
+ 
 ### result 
 your account will be open. 
 ### example 
@@ -31,14 +27,11 @@ your account will be open.
 | what you see  | what you need to put |
 | ------------- | ------------- |
 | ID number  | 1122168709 |
-| password  | Laa123  |
-
-(if you do not have an account)
-[log in (new user)](https://github.com/LamaAlsulamy/LamaAlsulamy/wiki/mason-log-in-(new-user))
+| password  | **********  |
 
 
-# Log in 
-(if you do not have an account)
+
+## Log in (if you do not have an account)
 ### summary
 if you are new and you do not have an account follow the steps.
 ### prerequisites
@@ -65,8 +58,60 @@ you going to have a new account.
 | birthdate  | 26/09/2003 |
 |  email | lamaalsulamy@gmail.com |
 | phone number  | 0545597983  |
-| password  | Kkb2335  |
+| password  | **********  |
 | address  | Makkah, awali |
 | blood type  | A+  |
 | religion  | Islam  |
-# view current diseases 
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/mason.jpg)
+
+This what the page would look like after entering the information.
+
+## view current diseases 
+## Create EHR
+
+### summary 
+
+This Task will allow you to create EHR for yourself to make it easy transferring data between hospitals.
+
+### prerequisites 
+
+patient information: 
+1.Name
+2.National ID number
+3.Phone number
+4.email
+5.password
+6.Account in Mason 
+
+### steps
+1. open the Log in page .
+2. Sign in using your log in data, Which you're going to need for : 
+
+- National ID Number
+- Password 
+
+3. You will receive an authentication code on your cell phone.
+4. enter the code in the authentication box then press "Enter":
+
+A. If the information were correct the home page will be displayed.
+B. Other wise it will show an error screen. Then you will have to repeat the steps from 1 to 4 with the correct information.
+
+ 
+
+### result
+
+After implementing the previous steps you will have your EHR created in the system. That can be easily transferred.
+
+### example
+
+| what you see  | what you need to enter |
+| ------------- | ------------- |
+| national ID number  | 1122168709  |
+| password  | ********** |
+| Authentication code  | **** |
+
+After entering the correct information. A page like this will appear in you screen 
+
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/Home%20page.png)
