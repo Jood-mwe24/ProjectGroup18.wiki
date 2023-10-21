@@ -1,6 +1,6 @@
 [review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki)
 
-# Here we are happy to answer frequently asked questions .
+# Here we answer your frequently asked questions .
 
 
 ### Who uses this application?
