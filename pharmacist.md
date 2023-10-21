@@ -26,7 +26,7 @@ You will need to log in from the home page, and the patient's ID number.
 1. Start from the home page interface (image 1).
 
 
-2. Enter your ID number and password to log in to the pharmacy system (image 2).
+2. Enter your ID number and password to log in  (image 2).
 
 
 3. Go to the “Patients Search” section.
@@ -37,7 +37,7 @@ button (image 3).
 4. Choose the view (image 4).
 
 
-5. It view the patient's information , including his medications (image 5).
+5. View patient information and treatment(image 5).
 
 ### result
 
@@ -83,7 +83,7 @@ You will need to log in from the home page, and the patient's ID number.
 2. Choose the add (image 1)
 
 
-3. It add the patient's information , including his medications(image 2)
+3. add patient treatment(image 2)
 
 ### Result
 
