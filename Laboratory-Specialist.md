@@ -33,6 +33,17 @@ The laboratory doctor can view the results.
 
 ### example
 
+| what you will see | how you enter |
+| ------------- | ------------- |
+| doctor name | asrar aljuhani |
+| Patient name| Ahmed Omar     |
+|Description| Vitamin D |
+| Patient's age | 42 years old |
+|the weight|70 |
+| height|170|
+| view| (click at the bottom view) |
+| result| Normal  |
+
 
 
 
