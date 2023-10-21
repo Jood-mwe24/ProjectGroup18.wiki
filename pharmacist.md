@@ -74,12 +74,12 @@ You will need to log in from the homepage as well as the patient's electronic me
 
 These pictures explain the steps for add  to the pharmacist
 
--Follow the 1st and 2nd 3nd steps of the previous task (view pharmacist) Click here for steps
+1.Follow the 1st and 2nd 3nd steps of the previous task (view pharmacist) Click here for steps
 
-1. Choose the add.
+2. Choose the add.
 
 
-2. It add the patient's information system, including his medications.
+3. It add the patient's information system, including his medications.
 
 ### Result
 The pharmacist can add medication for the patient and provide accurate information and instructions on how to use it.
