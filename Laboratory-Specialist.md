@@ -82,3 +82,14 @@ This task will help you add the laboratory.
 
 
 ### example 
+
+| what you will see | how you enter |
+| ------------- | ------------- |
+| doctor name | asrar aljuhani |
+| Patient name| Ahmed Omar     |
+|Description| Vitamin D |
+| Patient's age | 42 years old |
+|the weight|70 |
+| height|170|
+| add| (click at the bottom add) |
+| result| Normal  |
