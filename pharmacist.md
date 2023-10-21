@@ -64,7 +64,7 @@ You will need to log in from the homepage as well as the patient's electronic me
 
 
 ### Steps
-(Add pharmacist)
+
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/pad.png)
 
 1.Choose your healthcare provider on the first screen.
