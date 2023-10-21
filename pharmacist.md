@@ -18,7 +18,7 @@ You will need to log in from the home page, and the patient's ID number.
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/2C31EF06-9CCE-490E-B2C3-0B34E540F463.jpeg)
 
-These pictures explain the steps for presentation to the pharmacist 
+(These pictures explain the steps for presentation to the pharmacist )
 
 
 
@@ -76,7 +76,7 @@ You will need to log in from the homepage as well as the patient's electronic me
 
 
 
-These pictures explain the steps for add  to the pharmacist
+(These pictures explain the steps for add  to the pharmacist)
 
 1. Follow the 1st and 2nd 3nd steps of the previous task (view pharmacist) [Click here for steps](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist#steps)
 
