@@ -28,21 +28,14 @@ These pictures explain the steps for presentation to the pharmacist
 
 
 
-1. Start from the home page interface (image 1).
+1. After logging in the "Patient Search" Screen will display ( image 1 )
 
+3.  Enter the ID number of the the patient the search, then press “Search” 
+button (image 2).
 
-2. Enter your ID number and password to log in  (image 2).
+4. Choose the view bottom (image 3).
 
-
-3. Go to the “Patients Search” section.
- Enter the ID number of the the patient the search, then press “Search”
-button (image 3).
-
-
-4. Choose the view bottom (image 4).
-
-
-5. View patient information and treatment(image 5).
+5. View patient information and treatment(image 3).
 
 ### result
 
