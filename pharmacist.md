@@ -14,7 +14,7 @@ You will need to log in from the home page, and the patient's ID number.
 
 
 ### Steps 
-(View pharmacist)
+
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/F5218B91-9B0B-4C4E-9BFE-3DF1792965E5.jpeg)
 
 
