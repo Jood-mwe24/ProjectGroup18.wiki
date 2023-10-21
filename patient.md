@@ -26,7 +26,7 @@ After implementing the previous steps you will have your EHR created in the syst
 ### example
 
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/View%20EHRR.jpeg))
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/View%20EHRR.jpeg)
 
 The image on the top shows an example of a patient's EHR page that has been created.
  
