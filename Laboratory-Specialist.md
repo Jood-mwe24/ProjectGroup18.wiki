@@ -1,12 +1,12 @@
 [review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki)
 
-# view laboratory  test
+# View laboratory test
 
 ### summary 
 
-This task will help you view the laboratory
+This task will help you view the laboratory test data
 
-### requirements
+### prerequisites
 
 1.Laboratory specialist need to have an account and be logged in ( you can find the steps for how to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
 
@@ -16,7 +16,9 @@ This task will help you view the laboratory
 ### Steps 
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/92CD76D7-41C2-4807-B33D-478F7AA4E987.jpeg)
-(This picture shows the display steps)
+
+This image shows the display steps
+
 1. After logging in the "Patient Search" Screen will display ( image 1 )
 
 3.  Enter the ID number of the the patient the search, then press “Search” 
@@ -29,7 +31,7 @@ button (image 2).
 
 ### result
 
-The laboratory doctor can view the results.
+The laboratory specialist can view the results.
 
 ### example
 
@@ -47,7 +49,7 @@ The laboratory doctor can view the results.
 
 
 
-# add laboratory test data
+# Add laboratory test data
 
 ### summary 
 This task will help you add the laboratory.
@@ -78,7 +80,7 @@ button (image 2).
 
 ### result
 
-This task will help you add the laboratory.
+Adding the laboratory test data to the patient page
 
 
 ### example 
