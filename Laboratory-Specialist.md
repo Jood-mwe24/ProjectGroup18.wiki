@@ -49,6 +49,15 @@ This task will help you add the laboratory.
 
 ### steps
 
+1. After logging in the "Patient Search" Screen will display ( image 1 )
+
+3.  Enter the ID number of the the patient the search, then press “Search” 
+button (image 2).
+
+4. Choose the add bottom (image 3).
+
+5. Add patient information(image 3).
+
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/0C7A494C-58C7-43B3-BFB3-90FB0C32025A.jpeg)
 
