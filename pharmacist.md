@@ -17,15 +17,19 @@ You will need to log in from the home page, and the patient's ID number.
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/F5218B91-9B0B-4C4E-9BFE-3DF1792965E5.jpeg)
 
-1.Choose your healthcare provider on the first screen.
+ 1.Choose your healthcare provider on the first screen.
+
 
 2. Enter your username and password to log in to the pharmacy system.
+
 
 3. Go to the “Patients Search” section.
  Enter the EHR number in the search, then press “Search”
 button.
 
+
 4. Choose the view.
+
 
 5. It view the patient's information system, including his medications.
 
