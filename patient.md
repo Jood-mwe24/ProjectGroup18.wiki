@@ -37,22 +37,12 @@ This Task will display your existed EHR including (Research Participation screen
 
 ### prerequisite 
 
-[prerequisite Create EHR ](
+[prerequisite ](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient#prerequisite)
+It has the same prerequisite as the previous task."(create EHR)
 
 ### steps
-1. open the Log in page.
-2. Sign in using your log in data, which you are going to need for: 
 
-- National ID Number
-- Password 
-
-3. You will receive an authentication code on your cell phone.
-4. enter the code in the authentication box then press "Enter":
-
-- If the information were correct the home page will be displayed.
-- Otherwise, it will show an error screen. Then you will have to repeat the steps from 1 to 4 with the correct information.
-
- 
+q. Follow the 1st and 2nd steps of the previous task (create EHR ) [Click here for steps](
 
 ### result
 
