@@ -49,7 +49,9 @@ This task will help you add the laboratory.
 
 ### steps
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/18336F1F-B28B-4A38-A89A-9225904593D5.jpeg)
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/0C7A494C-58C7-43B3-BFB3-90FB0C32025A.jpeg)
+
 (This picture shows the steps for adding)
 
 
