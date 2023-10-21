@@ -67,7 +67,9 @@ please enter on prerequisites on the top to display it
 ### Steps
 
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/BD1DC7E9-7345-4B35-A79C-47C938E7FAEF.jpeg)
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/7902D796-9D34-4CBC-B97D-FB8F3EF0F52C.jpeg)
+
 
 These pictures explain the steps for adding a medicine for the patient  
 
@@ -75,11 +77,11 @@ These pictures explain the steps for adding a medicine for the patient
 
 2. Choose the add bottom (image 1)
 
-3. add patient treatment(image 2)
+3. add patient Medicine(image 2)
 
 ### Result
 
-The pharmacist can add the patient's treatment .
+The pharmacist can add the patient's Medicine  .
 
 ### example
 
