@@ -1,4 +1,4 @@
-[review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki)
+[review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki/ما-هو-مصون-؟)
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/MASON%20LOGO.png)
 
