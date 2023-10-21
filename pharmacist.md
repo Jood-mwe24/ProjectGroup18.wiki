@@ -64,7 +64,7 @@ You will need to log in from the homepage as well as the patient's electronic me
 
 ### Steps
 For Step 1 and 2 you must follow step 1 and 2 as well in the previous section ( View medicine ) 
-[click for the previous section](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist/_edit)
+[click for the previous section](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist)
 
 
 3. Once logged in, go to the "Search for Patients" section. 
