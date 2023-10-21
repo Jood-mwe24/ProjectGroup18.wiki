@@ -19,21 +19,21 @@ You will need to log in from the home page, and the patient's ID number.
 
 
 
-1.Choose your healthcare provider on the first screen (image 1)
+1.Choose your healthcare provider on the first screen (image 1).
 
 
-2. Enter your username and password to log in to the pharmacy system.
+2. Enter your username and password to log in to the pharmacy system(image 2).
 
 
 3. Go to the “Patients Search” section.
  Enter the EHR number in the search, then press “Search”
-button.
+button(image 3).
 
 
-4. Choose the view.
+4. Choose the view(image 4).
 
 
-5. It view the patient's information system, including his medications.
+5. It view the patient's information system, including his medications(image 5).
 
 ### result
 The pharmacist is able to view the patient's prescribed medications and provide accurate information and instructions regarding their usage.
