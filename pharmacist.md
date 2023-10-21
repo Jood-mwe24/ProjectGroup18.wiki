@@ -26,7 +26,7 @@ You will need to log in from the home page, and the patient's ID number.
 1. Start from the home page interface (image 1).
 
 
-2. Enter your username and password to log in to the pharmacy system (image 2).
+2. Enter your ID number and password to log in to the pharmacy system (image 2).
 
 
 3. Go to the “Patients Search” section.
