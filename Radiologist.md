@@ -5,7 +5,9 @@
 ### summary
 This task will help the radiologist to view radiology data for a specific patient.
 ### prerequisites
-1. The healthcare provider (The radiologist) log in data 
+
+1. Radiologist need to have an account and be logged in ( you can find the steps for how to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
+
 2. The patient ID number you need to view data for
 
 ### steps
@@ -31,7 +33,19 @@ The radiology page of the patient will be viewed ( image 5 )
 this task will help the radiologist to add radiology to a specific patient.
 
 ### prerequisites
-the radiologist needs the patient ID number, the date of the radiology, the radiology number, the doctor's name, the radiology image, the state, and the result.
+1. the radiologist needs the patient ID number
+
+2. the date of the radiology
+
+3. The radiology number
+
+4. The doctor's name
+
+5. The radiology image
+
+6. The state
+ 
+7. The result.
 
 ### steps
 1. search for the patient by the patient ID.
