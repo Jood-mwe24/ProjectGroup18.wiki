@@ -1,3 +1,6 @@
+[review Arabic translation](https://github.com/Ghala21/ArabicVersion/wiki)
+
+
 ### summary 
 Mason is a project allows sharing and exchanging electronic health records between hospitals, provides high security and synchronization, allows access to health information at any time in a faster and easier way.
 
