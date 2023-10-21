@@ -13,4 +13,4 @@ To facilitate operations for employees and patients.
 It is free for hospital staff and patients .
 
 ### Can the application be used on the browser?
-Of course you can.
+Yes you can.
