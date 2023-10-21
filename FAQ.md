@@ -2,7 +2,11 @@
 
 
 ### Who uses this application?
- All hospital employees in addition to patients .
+All hospital employees in addition to patients .
+
+### Why use this application?
+
+To facilitate operations for employees and patients.
 
 ### Is the application paid or free?
 It is free for hospital staff and patients .
