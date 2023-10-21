@@ -1,10 +1,10 @@
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/MASON%20LOGO.png)
 
-# The menu of the Mason Software Documentation
+# The menu of the Mason Documentation
 
 |Name of the page  |  Number of the page |
 |---|---|
-|[The menu of the Mason Software Documentation](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason)|[1](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason)|
+|[The menu of the Mason Documentation](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason)|[1](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason)|
 |[What is MASON ?](https://github.com/Jood-mwe24/ProjectGroup18/wiki/What-is-MASON-%3F) |[2](https://github.com/Jood-mwe24/ProjectGroup18/wiki/What-is-MASON-%3F)| 
 |[Patient page](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient) |[3](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient)|
 |[Doctor page](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor)  |[4](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor)|
