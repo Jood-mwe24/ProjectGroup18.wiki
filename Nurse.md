@@ -28,7 +28,7 @@ The Nurse can check the patient’s medical data and vital signs with the exact 
 
 
 ### example
-![image](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/3cc067f1-ee42-45cc-b10e-35df9f15641c)
+![WhatsApp Image 2023-10-21 at 15 02 46_2d5f4770](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/051b7898-1713-4255-8a4c-f42838dfed6d)
 
 
 # add medical data and vital signs data
@@ -59,7 +59,7 @@ The Nurse can add  the patient's medical data and vital signs with the exact inf
 
 ### example
 
-![WhatsApp Image 2023-10-21 at 15 02 46_8b99e5c2](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/16d64642-3891-4869-a7ae-28e9674cee4a)
+![WhatsApp Image 2023-10-21 at 15 02 44_a43d11d1](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/34ca97e9-c054-4bc6-9ef7-25895972867a)
 
 
 
