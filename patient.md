@@ -47,7 +47,7 @@ you going to have a new account.
 | birthdate  | 26/09/2003 |
 |  email | lamaalsulamy@gmail.com |
 | phone number  | 0545597983  |
-| password  | Kkb2335  |
+| password  | **********  |
 | address  | Makkah, awali |
 | blood type  | A+  |
 | religion  | Islam  |
