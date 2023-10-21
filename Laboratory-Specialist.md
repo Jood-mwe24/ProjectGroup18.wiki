@@ -86,7 +86,7 @@ This task will help you add the laboratory.
 | what you will see | how you enter |
 | ------------- | ------------- |
 | doctor name | asrar aljuhani |
-| Patient name| Sara saad    |
+| Patient name| Sara abdullah    |
 |Description| Vitamin D |
 | Patient's age | 33years old |
 |the weight|50Kg|
