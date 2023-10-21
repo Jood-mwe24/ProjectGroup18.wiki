@@ -3,4 +3,5 @@ Here is an explanation of difficult terms for you .
 | ------------- | ------------- |
 | EHR |  **Electric Health Record** an electronic version of a patients medical history. |
 |PNID |  |
+|ID|  |
 |Home page| it is the default or front page of a site. It is the first page that visitors see when they load a software |
