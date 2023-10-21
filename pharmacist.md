@@ -26,7 +26,7 @@ You will need to log in from the home page, and the patient's ID number.
 
 
 3. Go to the “Patients Search” section.
- Enter the EHR number in the search, then press “Search”
+ Enter the ID number of the the patient the search, then press “Search”
 button(image 3).
 
 
@@ -74,7 +74,7 @@ You will need to log in from the homepage as well as the patient's electronic me
 
 
 3. Go to the “Patients Search” section.
- Enter the EHR number in the search, then press “Search”
+ Enter the ID number of the patient in the search, then press “Search”
 button.
 
 
