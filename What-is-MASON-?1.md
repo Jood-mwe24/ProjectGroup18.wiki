@@ -1,0 +1,13 @@
+### Summary
+
+Mason is a project that allows sharing and exchanging electronic health records between hospitals, provides high security and synchronization, allows access to health information at any time in a faster and easier way.
+
+### Detailed overview
+
+
+One of the core sectors in the kingdom of Saudi Arabia and a 2030 vision is the healthcare sector, which aims to focus on upgrading healthcare services and solve the current health systems problems. One of the major problems facing the healthcare system is difficulty in sharing medical data between hospitals, therefore the patient may suffer when he/she moves from one hospital to another which leads to waste of time, money, and resources. Another problem facing the healthcare system is data loss which could be caused by attackers, corruption, or viruses. The health systems in any hospital may be attacked, which may lead to lose it data or part of it forever. Accordingly, this project aims to solve these problems using blockchain technology and creates a peer-to-peer network for healthcare systems in Saudi Arabia to store uniform electronic health records
+
+
+
+#### What does Mason offer?
+### example 
