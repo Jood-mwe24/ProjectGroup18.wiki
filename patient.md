@@ -38,23 +38,30 @@ This Task will display your existed EHR including (Research Participation screen
 ### prerequisite 
 
 [prerequisite ](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient#prerequisite)
+
 It has the same prerequisite as the previous task."(create EHR)
 
 ### steps
 
-q. Follow the 1st and 2nd steps of the previous task (create EHR ) [Click here for steps](
+[image reference ](
+
+1. Follow the 1st and 2nd steps of the previous task (create EHR ) [Click here for steps](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient#steps)
+2. click on "Research Participation" If you would like to display Research Participation screen.(image 3 )
+3. click on "My Account" If you would like to display My Account screen. ( image 4 )
+4. click on "Patient EHR" If you would like to view patient EHR screen ( image 5)
+5. After that Choose the data type you would like to display ( image 6 ) 
+
+type of data. For example, if he/she chose a diagnosis, then the “View Diagnoses” interface will be displayed.
 
 ### result
 
-After implementing the previous steps you will have your EHR created in the system. That can be easily transferred.
+You will be able to view your account, research participation page and your EHR page you have created depending on the data type you enter.
 
 ### example
 
-| what you see  | what you need to enter |
-| ------------- | ------------- |
-| national ID number | 1122168709 |
-| password | ********** |
-| Authentication code | **** |
+For example if you choose "View Diagnoses" data type the next page would be displayed on your screen .
+
+
 
 ## Add permission 
 
