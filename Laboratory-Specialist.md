@@ -8,6 +8,9 @@ You will need to log in from the home page as well as the patient's health recor
 
 
 ### steps
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/C7E349B9-396A-43ED-BF64-492E410CA39A.jpeg)
+
 1. Open the home page of the Laboratory system .
 
 2. Click the "Sign in" button in the middle of the page .
@@ -29,11 +32,7 @@ The doctor can check the patient's laboratory test data with the exact informati
 
 ### example
 
-(view laboratory )
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/C7E349B9-396A-43ED-BF64-492E410CA39A.jpeg)
-
-Through these steps, you can search for the patient and examine the laboratory results.
 
 
 # add laboratory test data
