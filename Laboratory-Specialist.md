@@ -10,20 +10,20 @@ You will need to log in from the home page, and the patient's ID number.
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/C7E349B9-396A-43ED-BF64-492E410CA39A.jpeg)
 
-1. Open the home page of the Laboratory system .
+1. Start from the home page interface (image 1).
 
-2. Click the "Sign in" button in the middle of the page .
 
-3. Enter your username and password to log in.
+2. Enter your username and password to log in to the pharmacy system (image 2).
 
-4. Once logged in, go to the “Patient Search” section.
 
-5. Enter the patient's EHR number in the search field and click on the "Search" 
-button.
+3. Go to the “Patients Search” section.
+ Enter the ID number of the the patient the search, then press “Search”
+button (image 3).
 
-6. Choose to display Practical data.
 
-7. The Laboratory Test view interface will be displayed.
+4. Choose the view (image 4).
+
+5.
 
 ### result
 The doctor can check the patient's laboratory test data with the exact information used.
