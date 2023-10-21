@@ -39,8 +39,8 @@ The laboratory doctor can view the results.
 | Patient name| Ahmed Omar     |
 |Description| Vitamin D |
 | Patient's age | 42 years old |
-|the weight|70 |
-| height|170|
+|the weight|70 kg|
+| height|170 Cm|
 | view| (click at the bottom view) |
 | result| Normal  |
 
@@ -89,7 +89,8 @@ This task will help you add the laboratory.
 | Patient name| Ahmed Omar     |
 |Description| Vitamin D |
 | Patient's age | 42 years old |
-|the weight|70 |
-| height|170|
+|the weight|70 Kg|
+| height|170 cm|
 | add| (click at the bottom add) |
 | result| Normal  |
+|  image |   image | (upload the image of the laboratory )  |   
