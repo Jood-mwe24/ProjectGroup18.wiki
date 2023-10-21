@@ -1,7 +1,7 @@
 # the menu of the Mason Software Documentation
 | name of the page   | number of the page |
 | ------------- | ------------- |
-| what is mason's | [1](https://github.com/Jood-mwe24/ProjectGroup18/wiki/What-is-MASON-%3F) |
+| what is MASON ? | [1](https://github.com/Jood-mwe24/ProjectGroup18/wiki/What-is-MASON-%3F) |
 | Patient |[2](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient) |
 | Doctor | [3](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor) |
 | Pharmacist | [4](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist) |
