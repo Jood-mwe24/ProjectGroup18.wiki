@@ -15,9 +15,15 @@ This image shows the first page that will be displayed for the user.
 
 The Second page will display The next two choices  :
 
-1. Create Account ( If you don't have an account already )
 
-2. Log In ( If you already have an account )
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/Log%20in%20screen.png)
+
+This image displays the option you have when using mason to log in 
+
+
+1. Create Account ( If you don't have an account already ) ( image 2)
+
+2. Log In ( If you already have an account ) ( image 1 )
 
 #  Log in (if you have an account) 
 
@@ -52,13 +58,29 @@ you will have access for your information ( your account ).
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/ifyouhaveaccountpg.jpg)
 
+This image shows the interface you will see after choosing the desired icon.
 
 
-## Log in (if you do not have an account)
+
+## Create Account, Log in (if you do not have an account)
+
 ### summary
-if you are new and you do not have an account follow the steps.
+if you are new and you do not have an account follow the steps.( create account )
+This task will show you how log in when you don't have an account 
+
 ### prerequisites
-you need your National ID number, birthdate, email, phone number, password, address, blood type, and religion.
+
+you will need the following : 
+
+1. your Personal National ID number 
+2. birthdate 
+3. email 
+4. phone number 
+5. password 
+6. address 
+7. blood type 
+8. religion
+
 ### steps
 1. open the application.
 2. click at create account.
@@ -112,19 +134,21 @@ patient information:
 2. Sign in using your log in data, Which you're going to need for : 
 
 - National ID Number
+
 - Password 
 
 3. You will receive an authentication code on your cell phone.
 4. enter the code in the authentication box then press "Enter":
 
 A. If the information were correct the home page will be displayed.
+
 B. Other wise it will show an error screen. Then you will have to repeat the steps from 1 to 4 with the correct information.
 
  
 
 ### result
 
-After implementing the previous steps you will have your EHR created in the system. That can be easily transferred.
+After implementing the previous steps you will have an account created in the system. That can be easily logged in later with your own information .
 
 ### example
 
@@ -138,3 +162,5 @@ After entering the correct information. A page like this will appear in you scre
 
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/Home%20page.png)
+
+This image shows the first page you will see after logging in .
