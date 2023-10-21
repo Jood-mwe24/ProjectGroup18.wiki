@@ -37,7 +37,7 @@ This Task will display your existed EHR including (Research Participation screen
 
 ### prerequisites
 
-[prerequisite ](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient#prerequisite)
+[prerequisite ](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient#prerequisites)
 
 It has the same prerequisite as the previous task."(create EHR)
 
@@ -76,7 +76,7 @@ This task would help the patient to insert the permission by the healthcare prov
 
 ### prerequisites 
 
-[prerequisite ](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient#prerequisite)
+[prerequisite ](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient#prerequisites)
 
 It has the same prerequisite as the previous task."(create EHR)
  
