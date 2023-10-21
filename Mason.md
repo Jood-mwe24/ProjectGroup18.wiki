@@ -1,19 +1,17 @@
-[review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki)
+[مراجعة الترجمة العربية](https://github.com/JUMANA7/ArabicVersion/wiki)
 
-# The menu of Mason Documentation
+# قائمة توثيق ميسون
 
-|Name of the page  |  Number of the page |
+|اسم الصفحة | رقم الصفحة |
 |---|---|
-|[The menu of Mason Documentation](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason)|[1](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason)|
-|[What is MASON ?](https://github.com/Jood-mwe24/ProjectGroup18/wiki/What-is-MASON-%3F) |[2](https://github.com/Jood-mwe24/ProjectGroup18/wiki/What-is-MASON-%3F)| 
-|[Patient page](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient) |[3](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient)|
-|[Doctor page](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor)  |[4](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor)|
-|[Pharmacist page](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist)| [5](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist) |
-|[Radiologist page](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Radiologist)| [6](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Radiologist) |
-|[Laboratory Specialist page](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Laboratory-specialist)  |[7](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Laboratory-specialist)|
-|[Reference page](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Reference)  | [8](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Reference)|
-
-
+|[قائمة وثائق ميسون](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason)|[1](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason) |
+|[ما هو الماسون؟](https://github.com/Jood-mwe24/ProjectGroup18/wiki/What-is-MASON-%3F) |[2](https://github.com/Jood-mwe24/ ProjectGroup18/wiki/What-is-MASON-%3F)|
+|[صفحة المريض](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient) |[3](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient)|
+|[صفحة الطبيب](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor) |[4](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor)|
+|[صفحة الصيدلي](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist)| [5](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist) |
+|[صفحة أخصائي الأشعة](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Radiologist)| [6](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Radiologist) |
+|[صفحة أخصائي المختبر](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Laboratory-specialist) |[7](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Laboratory- متخصص)|
+|[الصفحة المرجعية](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Reference) | [8](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Reference)|
 
 
 
