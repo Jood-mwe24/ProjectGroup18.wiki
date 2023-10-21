@@ -25,7 +25,13 @@ The Nurse can check the patient’s medical data and vital signs with the exact 
 
 
 ### example
-
+| what you will see | how you enter |
+| ------------- | ------------- |
+| doctor name | Sara Ahmed |
+| password | ********* |
+|Authenticator | **** |
+| patient PNID | 1112233964 |
+| view | (click at the bottom view ) |
 
 
 # add medical data and vital signs data
