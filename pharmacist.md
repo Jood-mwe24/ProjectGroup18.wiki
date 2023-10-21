@@ -95,6 +95,6 @@ The pharmacist can add medication for the patient and provide accurate informati
 |Description| blood pressure |
 | Patient's age | 42 years old |
 | view | (click at the bottom add) |
-|   |     |
+|  image | (upload the image of the medicine)  |    
 
 
