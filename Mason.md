@@ -1,6 +1,6 @@
 # Table Of Content 
 
-[Doctor](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor) page
+[Doctor](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor)  page
 ---
 
 [Nurse](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Nurse)  page
