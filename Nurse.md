@@ -1,4 +1,6 @@
-## view EHR medical data and vital signs
+[review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki)
+
+# view EHR medical data and vital signs
 
 ### summary 
 this task shows how a Nurse will view a patient’s medical data and vital signs. 
