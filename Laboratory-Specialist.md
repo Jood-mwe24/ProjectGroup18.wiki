@@ -42,12 +42,16 @@ The laboratory doctor can view the results.
 This task will help you add the laboratory.
 
 ### requirements
-You will need to log in from the home page as well as the patient's health record number
+
+1.Laboratory specialist need to have an account and be logged in ( you can find the steps for how to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
+
+2. Patient's Personal National ID
 
 ### steps
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/18336F1F-B28B-4A38-A89A-9225904593D5.jpeg)
 (This picture shows the steps for adding)
+
 
 ### result
 
