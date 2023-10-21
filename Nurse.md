@@ -6,7 +6,8 @@
 this task shows how a Nurse will view a patient’s medical data and vital signs. 
 
 ### requirements
-1. you need your national ID number and your password.
+1. you need your national ID number and your password, ( you can find the steps to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
+
 2. The patient ID number you need to view data for.
 
 
@@ -42,7 +43,7 @@ The Nurse can check the patient’s medical data and vital signs with the exact 
 This task will help you add the practical medical data and vital signs data to the patient 
 
 ### requirements
-1. you need your national ID number and your password.
+1. you need your national ID number and your password, ( you can find the steps to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
 2. The patient ID number you need to view data for.
 
 ### steps
