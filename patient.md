@@ -1,4 +1,4 @@
-[review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki)
+[review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki/المريض)
 
 # Create EHR
 
