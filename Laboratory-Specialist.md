@@ -37,7 +37,7 @@ The laboratory specialist can view the results.
 
 | what you will see | how you enter |
 | ------------- | ------------- |
-| doctor name | asrar aljuhani |
+| doctor name | saad aljuhani |
 | Patient name| Ahmed Omar     |
 |Description| Vitamin D |
 | Patient's age | 42 years old |
@@ -87,7 +87,7 @@ Adding the laboratory test data to the patient page
 
 | what you will see | how you enter |
 | ------------- | ------------- |
-| doctor name | asrar aljuhani |
+| doctor name | saad aljuhani |
 | Patient name| Sara abdullah    |
 |Description| Vitamin D |
 | Patient's age | 33years old |
