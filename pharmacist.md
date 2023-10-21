@@ -19,7 +19,7 @@ You will need to log in from the home page, and the patient's ID number.
 
 
 
-1.Choose your healthcare provider on the first screen.
+1.Choose your healthcare provider on the first screen (image 1)
 
 
 2. Enter your username and password to log in to the pharmacy system.
