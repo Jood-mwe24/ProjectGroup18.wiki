@@ -17,7 +17,7 @@ This task will help you view the laboratory test data
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/92CD76D7-41C2-4807-B33D-478F7AA4E987.jpeg)
 
-This image shows the display steps
+(This image shows the display steps)
 
 1. After logging in the "Patient Search" Screen will display ( image 1 )
 
