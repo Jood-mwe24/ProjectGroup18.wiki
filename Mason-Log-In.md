@@ -5,6 +5,9 @@ The first page will be displayed is a page that contains two icons :
 2. The one on the right leads to the healthcare providers log in page ( 2 )
 
 
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/entry%20page.png)
+
+This image shows the first page that will be displayed for the user.
 
 # Log in
 (if you have an account) 
