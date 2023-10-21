@@ -13,6 +13,11 @@ this task shows how a doctor will view a patient’s medical data.
 (view medical data )
 
 ![WhatsApp Image 2023-10-21 at 15 02 46_c457b208](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/e009807f-0927-4142-9da2-6fc923e72d69)
+1. Click on healthcare provider log in to view the log in page ( image 1 )
+2. Enter your own log in data ( image 2 )
+3. Click on "Log in"
+4. Enter the patient PNID, then click "search" ( image 3 )
+5. Press on "View medical Data" on sublist of the page ( image 4 )
 
 
 ### result
@@ -30,33 +35,27 @@ The doctor can check the patient’s medical data with the exact information use
 This task will help you add the practical medical data to the patient 
 
 ### requirements
-1. The healthcare provider (The doctor) log in data 
-2. The patient ID number you need to view data for
+1. you need your national ID number and your password.
+2. The patient ID number you need to view data for.
 
-1. Open the home page of the Doctor system .
+### Steps
+(add medical data )
 
-2. Click the "Sign in" button in the middle of the page .
+![WhatsApp Image 2023-10-21 at 15 02 46_80cd2722](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/17248f02-f763-4b0d-a45d-2193eae37530)
 
-3. Enter your username and password to log in.
+1. Click on healthcare provider log in to view the log in page ( image 1 )
+2. Enter your own log in data ( image 2 )
+3. Click on "Log in"
+4. Enter the patient PNID, then click "search" ( image 3 )
+5. Press on "View medical Data" on sublist of the page ( image 4 )
 
-4. Once logged in, go to the “Patient Search” section.
 
-5. Enter the patient's EHR number in the search field and click on the "Search" 
-button .
 
-6. Choose Add Process medical Data
 
-7. The medical data add interface will be displayed.
 
 ### result
 The doctor can add  the patient's medical data with the exact information used.
 
 ### example
-(add medical data )
-
-![WhatsApp Image 2023-10-21 at 15 02 46_80cd2722](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/17248f02-f763-4b0d-a45d-2193eae37530)
-
-
-
 
 
