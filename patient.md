@@ -13,7 +13,7 @@ This Task Will explain how to could the patient create an EHR .
 This image will show the interfaces that appears when logged in for the patient 
 
 ### steps
-1. After logging in the first page would appear would be the Home Page ( image 1 )
+1. After logging in the first page appears would be the Home Page ( image 1 )
 2. Press on the subtitle "Create EHR " ( image 2 )
 
 
