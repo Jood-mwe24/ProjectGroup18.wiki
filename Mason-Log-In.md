@@ -1,3 +1,5 @@
+[review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki)
+
 # Entry Page 
 
 The first page will be displayed is a page that contains two icons :
