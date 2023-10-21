@@ -30,6 +30,7 @@ The doctor can check the patient’s medical data with the exact information use
 
 
 ### example
+(view medical data )
 
 ![WhatsApp Image 2023-10-21 at 15 02 46_c457b208](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/e009807f-0927-4142-9da2-6fc923e72d69)
 
@@ -61,6 +62,7 @@ button .
 The doctor can add  the patient's medical data with the exact information used.
 
 ### example
+(add medical data )
 
 ![WhatsApp Image 2023-10-21 at 15 02 46_80cd2722](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/17248f02-f763-4b0d-a45d-2193eae37530)
 
