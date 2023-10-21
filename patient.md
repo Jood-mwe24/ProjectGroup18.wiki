@@ -24,7 +24,7 @@ After implementing the previous steps you will have your EHR created in the syst
 ### example
 
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/create%20EHR.png)
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/View%20EHRR.jpeg))
 
 The image on the top shows an example of a patient's EHR page that has been created.
  
@@ -90,5 +90,6 @@ It has the same prerequisite as the previous task."(create EHR)
 ### result
 
 1.The new permission would be added to your Account.
+
 2.The pervious permission would be updated with the new one.
 
