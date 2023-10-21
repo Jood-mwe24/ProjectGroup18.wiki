@@ -72,15 +72,23 @@ For example if you choose "View Diagnoses" data type the next page would be disp
 
 ### summary 
 
-This task would help the patient to insert the permission by the healthcare provider.
+This task would help the patient to insert the permission by the healthcare provider and update it .
 
 ### prerequisites 
 
+[prerequisite ](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient#prerequisite)
 
+It has the same prerequisite as the previous task."(create EHR)
  
+### steps 
+
+1. Follow the 1st and 2nd steps of the previous task (create EHR ) [Click here for steps](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient#steps)
+
+2. click on "Add permission " If you would like to insert a new permission 
+3. Click on " update permission " if you would like to update your previous permission
 
 ### result
 
-After implementing the previous steps you will have your EHR created in the system. That can be easily transferred.
+1.The new permission would be added to your Account.
+2.The pervious permission would be updated with the new one.
 
-### example
