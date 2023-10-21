@@ -88,6 +88,13 @@ The pharmacist can add medication for the patient and provide accurate informati
 
 ### example
 
-
+| what you will see | how you enter |
+| ------------- | ------------- |
+| doctor name | asrar aljuhani |
+| Patient name| Ahmed Omar     |
+|Description| blood pressure |
+| Patient's age | 42 years old |
+| view | (click at the bottom add) |
+|   |     |
 
 
