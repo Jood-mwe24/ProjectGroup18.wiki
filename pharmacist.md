@@ -47,9 +47,7 @@ The pharmacist is able to view the patient's prescribed medications and provide 
 | date | 2021-3-30 |
 | doctor name | asrar aljuhani |
 |Description| blood pressure |
-| image | () |
 | state | accepted |
-| result |  |
 | add | (click at the bottom add) |
 
  
