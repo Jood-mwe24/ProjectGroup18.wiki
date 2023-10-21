@@ -2,9 +2,6 @@
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/MASON%20LOGO.png)
 
-[review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki)
-
-
 ### summary 
 Mason is a project allows sharing and exchanging electronic health records between hospitals, provides high security and synchronization, allows access to health information at any time in a faster and easier way.
 
