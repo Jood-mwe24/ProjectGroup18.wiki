@@ -6,9 +6,15 @@
 This task will help you view the practical test to the patient 
 
 ### requirements
-You will need to log in from the home page, and the patient's ID number.
 
-### steps
+1. Pharmacist 
+Laboratory specialist need to have an account and be logged in ( you can find the steps for how to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
+
+2. Patient's Personal National ID
+
+
+### Steps 
+
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/53FDEFDC-9F55-4A5A-AAD4-42883F1B3DE1.jpeg)
 
