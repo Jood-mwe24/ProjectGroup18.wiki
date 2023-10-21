@@ -19,7 +19,7 @@ You will need to log in from the home page, and the patient's ID number.
 
 
 
-1.Choose your healthcare provider on the first screen (image 1).
+1. Start from the home page interface (image 1).
 
 
 2. Enter your username and password to log in to the pharmacy system(image 2).
@@ -67,7 +67,7 @@ You will need to log in from the homepage as well as the patient's electronic me
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/pad.png)
 
-1.Choose your healthcare provider on the first screen.
+1. Start from the home page interface .
 
 
 2. Enter your username and password to log in to the pharmacy system.
