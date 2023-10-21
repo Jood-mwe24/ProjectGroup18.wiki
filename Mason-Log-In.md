@@ -4,32 +4,51 @@
 
 The first page will be displayed is a page that contains two icons :
 1. The one on the left leads to the patient log in page ( 1 )
-2. The one on the right leads to the healthcare providers log in page ( 2 )
 
+2. The one on the right leads to the healthcare providers log in page ( 2 )
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/entry%20page.png)
 
 This image shows the first page that will be displayed for the user.
 
-##  Log in (if you have an account) 
+# Log In Page
+
+The Second page will display The next two choices  :
+
+1. Create Account ( If you don't have an account already )
+
+2. Log In ( If you already have an account )
+
+#  Log in (if you have an account) 
+
 ### Summary
-this task will help you to get your information.
+
+this task will help you to reach out for your information.
+
 ### Prerequisites
-you need your National ID number and your password.
+
+you need your personal National ID number and The password you have assigned to your self the first time.
+
 ### steps
-1. open the application app.
+
+1. Open the log in page.
+
 2. inter your National ID number.
+
 3. inter your password.
 
  
 ### result 
-your account will be open. 
+
+you will have access for your information ( your account ).
+ 
 ### example 
 
 | what you see  | what you need to put |
 | ------------- | ------------- |
 | ID number  | 1122168709 |
 | password  | **********  |
+
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/ifyouhaveaccountpg.jpg)
 
