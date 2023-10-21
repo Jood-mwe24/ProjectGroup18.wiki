@@ -25,6 +25,14 @@ The doctor can check the patient’s medical data with the exact information use
 
 
 ### example
+| what you will see | how you enter |
+| ------------- | ------------- |
+| doctor name | Sara Ahmed |
+| password | ********* |
+|Authenticator | **** |
+| patient PNID | 1112233964 |
+| view | (click at the bottom view ) |
+
 
 
 
@@ -61,6 +69,15 @@ This task will help you add the practical medical data to the patient
 The doctor can add  the patient's medical data with the exact information used.
 
 ### example
+| what you will see | how you enter |
+| ------------- | ------------- |
+| doctor name | Sara Ahmed |
+| password | ********* |
+|Authenticator | **** |
+| patient PNID | 1112233964 |
+| add | (click at the bottom add) |
+| Type of medical data | Claims data. |
+
 
 
 
