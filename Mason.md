@@ -1,5 +1,3 @@
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/MASON%20LOGO.png)
-
 # The menu of Mason Documentation
 
 |Name of the page  |  Number of the page |
