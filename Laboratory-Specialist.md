@@ -16,7 +16,7 @@ This task will help you view the laboratory
 ### Steps 
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/92CD76D7-41C2-4807-B33D-478F7AA4E987.jpeg)
-(These pictures show the steps for presentation to the laboratory doctor)
+(This picture shows the display steps)
 1. After logging in the "Patient Search" Screen will display ( image 1 )
 
 3.  Enter the ID number of the the patient the search, then press “Search” 
@@ -46,6 +46,8 @@ You will need to log in from the home page as well as the patient's health recor
 
 ### steps
 
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/18336F1F-B28B-4A38-A89A-9225904593D5.jpeg)
+(This picture shows the steps for adding)
 
 ### result
 
