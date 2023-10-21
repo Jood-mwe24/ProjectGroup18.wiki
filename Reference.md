@@ -18,7 +18,7 @@ Mason is a software program that helps the hospitals to share EHR of the patient
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/REfrence.png)
 
-THis infographic explains the connections between all the users of mason.
+This infographic explains the connections between all the users of mason.
 And how all the healthcare providers are connected to the patient.
 
 
