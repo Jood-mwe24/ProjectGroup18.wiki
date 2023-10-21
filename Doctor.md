@@ -48,6 +48,7 @@ This task will help you add the practical medical data to the patient
 3. Click on "Log in"
 4. Enter the patient PNID, then click "search" ( image 3 )
 5. Press on "add medical Data" on sublist of the page ( image 4 )
+6. Press the type of medical data
 
 
 
