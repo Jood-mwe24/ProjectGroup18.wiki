@@ -40,8 +40,8 @@ button (image 3).
 5. It view the patient's information , including his medications (image 5).
 
 ### result
-The pharmacist can view the patient's treatment and information .
 
+The pharmacist can view the patient's treatment .
 
 ### example
 
@@ -82,10 +82,11 @@ You will need to log in from the homepage as well as the patient's electronic me
 2. Choose the add (image 1)
 
 
-3. It add the patient's information system, including his medications(image 2)
+3. It add the patient's information , including his medications(image 2)
 
 ### Result
-The pharmacist can add medication for the patient and provide accurate information and instructions on how to use it.
+
+The pharmacist can add the patient's treatment .
 
 ### example
 
