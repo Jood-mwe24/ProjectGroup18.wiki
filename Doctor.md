@@ -1,3 +1,5 @@
+ [review Arabic translation](https://github.com/JUMANA7/ArabicVersion/wiki)
+
 ## view EHR medical data
 
 ### summary 
