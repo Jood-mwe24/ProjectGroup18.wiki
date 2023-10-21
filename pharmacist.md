@@ -20,7 +20,9 @@ This task will help you to view the medicine of the patient.
 
 
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/FA085413-3472-4ADA-90E4-49F2C23F0207.jpeg)
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/39EE2AE0-B059-4EF5-B40A-37E5E9DA2A92.jpeg)
+
 
 
 These pictures explain the steps for presentation to the pharmacist 
