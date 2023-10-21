@@ -31,10 +31,7 @@ The doctor can check the patient’s medical data with the exact information use
 
 ### example
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/cf8630a0-0645-4d54-8084-83b3741170d5)
-
-
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/21425796-2F32-4237-98CB-9213A5FD1421.jpeg)
+![image](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/68227665-dd3d-48cb-9e7c-c6741cbf8f77)
 
 
 # add medical data
