@@ -8,6 +8,9 @@ This Task Will explain how to could the patient create an EHR .
 
 1. Patient need to have an account and be logged in ( you can find the steps for how to log in in this page provided )[Click here]( https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason-Log-In)
 
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/patient%20interfaces.png)
+
+This image will show the interfaces that appears when logged in for the patient 
 
 ### steps
 1. After logging in the first page would appear would be the Home Page 
@@ -20,13 +23,8 @@ After implementing the previous steps you will have your EHR created in the syst
 
 ### example
 
-| what you see  | what you need to enter |
-| ------------- | ------------- |
-| national ID number | 1122168709 |
-| password | ********** |
-| Authentication code | **** |
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/patient%20interfaces.png)
+
  
 
 # View own EHR 
