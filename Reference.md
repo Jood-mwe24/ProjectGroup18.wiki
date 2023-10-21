@@ -42,12 +42,4 @@ And how all the healthcare providers are connected to the patient.
 |Get EHR data | failed view EHR data |
 |Get current disease |failed View current disease |
 |Get Medical data history | failed view medical data history|
-|
-|
 
-
-
-
-
-tutorials 
-tables
