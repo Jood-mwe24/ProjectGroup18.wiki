@@ -59,6 +59,9 @@ The Nurse can add  the patient's medical data and vital signs with the exact inf
 
 ### example
 
+![WhatsApp Image 2023-10-21 at 15 02 46_8b99e5c2](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/16d64642-3891-4869-a7ae-28e9674cee4a)
+
+
 
 
 
