@@ -3,13 +3,13 @@
 
 
 ### summary
-This task will help you to view the medicine to the patient .
+This task will help you to view the medicine of the patient.
 
 
 
 
-### Rerequisites
-You will need to log in from the home page as well as the patient's EHR number.
+### Prerequisites
+You will need to log in from the home page, and the patient's ID number.
 
 
 
