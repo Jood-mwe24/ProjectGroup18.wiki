@@ -10,7 +10,7 @@ You will need to log in from the home page, and the patient's ID number.
 
 ### steps
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/C7E349B9-396A-43ED-BF64-492E410CA39A.jpeg)
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/53FDEFDC-9F55-4A5A-AAD4-42883F1B3DE1.jpeg)
 
 1. Start from the home page interface (image 1).
 
