@@ -37,11 +37,10 @@ button (image 3).
 4. Choose the view (image 4).
 
 
-5. It view the patient's information system, including his medications (image 5).
+5. It view the patient's information , including his medications (image 5).
 
 ### result
-The pharmacist is able to view the patient's prescribed medications and provide accurate information and instructions regarding their usage.
-
+The pharmacist can view the patient's treatment and information .
 
 
 ### example
