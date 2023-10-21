@@ -6,12 +6,16 @@ Mason is a software program that helps the hospitals to share EHR of the patient
 **All of the users have to have an account in mason so they would be able to use mason and its functions and tasks.**
 |User | Tasks and functions |
 |---|---|
-|Doctor|
-|Nurse|
-|Radiologist|
-|Laboratory Specialist|
-|Pharmacist|
-|Patient| 
+|Doctor|The doctor is able to view his patients EHR medical data and Add a new medical data to it |
+|Nurse|The Nurse can view Vital Signs data and Add them to the patient's page "EHR" |
+|Radiologist|The radiology adds and view the radiology data of the patient |
+|Laboratory Specialist| The Laboratory Specialist can view previous laboratory test and add new laboratory test data|
+|Pharmacist|The Pharmacist can add and view the patient's medicines data |
+|Patient|The patient share all the healthcare providers The pages when they have the patient's personal national ID. Hence He can view his own EHR medical data, vital sings data, radiology data, laboratory test data and medicine data. And can as well add a new permission or update an old one. Plus He can create His Own EHR so the transformation would be easy|
+
+
+
+
 
 
 ### glossary
@@ -26,6 +30,9 @@ Mason is a software program that helps the hospitals to share EHR of the patient
 |Home page| it is the default or front page of a site. It is the first page that visitors see when they load a software |
 
 ### Error Messages
+| user | Error |
+|---|---|
+
 
 
 
