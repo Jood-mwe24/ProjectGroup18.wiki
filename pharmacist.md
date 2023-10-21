@@ -44,7 +44,7 @@ button (image 3).
 
 ### result
 
-The pharmacist can view the patient's treatment .
+The pharmacist can view the patient's Medicine .
 
 ### example
 
@@ -83,14 +83,14 @@ You will need to log in from the home page, and the patient's ID number.
 
 1. Follow the 1st and 2nd 3nd steps of the previous task (view pharmacist) [Click here for steps](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist#steps)
 
-2. Choose the add (image 1)
+2. Choose the add bottom (image 1)
 
 
-3. add patient treatment(image 2)
+3. add patient Medicine(image 2)
 
 ### Result
 
-The pharmacist can add the patient's treatment .
+The pharmacist can add the patient's Medicine .
 
 ### example
 
@@ -100,7 +100,7 @@ The pharmacist can add the patient's treatment .
 | Patient name| Ahmed Omar     |
 |Description| blood pressure |
 | Patient's age | 42 years old |
-| view | (click at the bottom add) |
+| add| (click at the bottom add) |
 |  image | (upload the image of the medicine)  |    
 
 
