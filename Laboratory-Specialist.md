@@ -93,4 +93,4 @@ This task will help you add the laboratory.
 | height|160cm|
 | add| (click at the bottom add) |
 | result|23-low |
-|  image |  (upload the image of the laboratory )  |   
+|  image | (upload the image of the medicine)  |   
