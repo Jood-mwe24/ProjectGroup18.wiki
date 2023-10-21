@@ -42,7 +42,15 @@ The pharmacist is able to view the patient's prescribed medications and provide 
 
 ### example
 
-
+| what you will see | how you enter |
+| ------------- | ------------- |
+| date | 2021-3-30 |
+| doctor name | asrar aljuhani |
+|Description|   |
+| image | () |
+| state | accepted |
+| result |  |
+| add | (click at the bottom add) |
 
  
 
