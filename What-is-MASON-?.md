@@ -14,6 +14,6 @@ Since one of the major problems in healrcre system is difficulty in sharing medi
 
 ### example 
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/infographic1.png)
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/infographic.png)
 
 The Infographic on the top shows and explains how one of the tasks of mason be processed.
