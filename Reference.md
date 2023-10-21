@@ -3,7 +3,7 @@
 ### Summary 
 Mason is a software program that helps the hospitals to share EHR of the patient between the healthcare providers, to help solving the problem of difficulty in sharing data, security to save them from loss,  save money, time, and resources.
 
-### More!
+### More
 **All of the users have to have an account in mason so they would be able to use mason and its functions and tasks.**
 |User | Tasks and functions |
 |---|---|
