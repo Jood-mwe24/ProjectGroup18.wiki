@@ -78,7 +78,7 @@ You will need to log in from the homepage as well as the patient's electronic me
 
 These pictures explain the steps for add  to the pharmacist
 
-1. Follow the 1st and 2nd 3nd steps of the previous task (view pharmacist) [Click for steps]https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist#steps
+1. Follow the 1st and 2nd 3nd steps of the previous task (view pharmacist) [Click here for steps]https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist#steps
 
 2. Choose the add (image 1)
 
