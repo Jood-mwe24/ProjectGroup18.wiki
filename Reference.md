@@ -39,7 +39,10 @@ And how all the healthcare providers are connected to the patient.
 |---|---|
 |validation of log in data | display error message |
 |Log in authentication | display user not found |
-|Get EHR data | Fails view EHR data |
+|Get EHR data | failed view EHR data |
+|Get current disease |failed View current disease |
+|Get Medical data history | failed view medical data history|
+|
 |
 
 
