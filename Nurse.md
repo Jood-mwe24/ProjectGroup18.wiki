@@ -13,6 +13,11 @@ this task shows how a Nurse will view a patient’s medical data and vital signs
 (view medical data and vital signs )
 ![WhatsApp Image 2023-10-21 at 15 02 46_2d5f4770](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/051b7898-1713-4255-8a4c-f42838dfed6d)
 
+1. Click on healthcare provider log in to view the log in page ( image 1 )
+2. Enter your own log in data ( image 2 )
+3. Click on "Log in"
+4. Enter the patient PNID, then click "search" ( image 3 )
+5. Press on "View medical Data and vital signs " on sublist of the page ( image 4 )
 
 
 ### result
