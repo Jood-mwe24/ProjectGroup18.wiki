@@ -14,21 +14,25 @@ You will need to log in from the home page as well as the patient's EHR number.
 
 
 ### Steps 
-1. Open the home page of the pharmacy system
+1. Choose the healthcare provider in the first screen ( image 1 )
 
-2. Click the "Sign in" button in the middle of the page .
+2. Enter your log in data to open your home page ( image 2 )
 
-3. Enter your username and password to login to the pharmacy system
+3. Press on the subtitle that holds " Pharmacy System ".
 
-4. Once logged in, navigate to the "Patient Search" section
+4. Click the "Sign in" button in the middle of the page .
 
-5. Enter the patient's EHR number in the search field and click on the "Search" 
+5. Enter your username and password to login to the pharmacy system
+
+6. Once logged in, navigate to the "Patient Search" section
+
+7. Enter the patient's EHR number in the search field and click on the "Search" 
 button
 
-6. The system will display the patient's information, including their medication 
+8. The system will display the patient's information, including their medication 
 history
 
-7. Select the medication tab to view the list of prescribed medications for the patient
+9. Select the medication tab to view the list of prescribed medications for the patient
 
 
 
@@ -59,17 +63,17 @@ You will need to log in from the homepage as well as the patient's electronic me
 
 
 ### Steps
-1. Open the pharmacy system's homepage. 
+For Step 1 and 2 you must follow step 1 and 2 as well in the previous section ( View medicine ) 
+[click for the previous section](https://github.com/Jood-mwe24/ProjectGroup18/wiki/pharmacist/_edit)
 
-2. Click the "Sign in" button in the middle of the page.
 
-3. Enter your username and password to log in to the pharmacy system.
+3. Once logged in, go to the "Search for Patients" section. 
 
-4. Once logged in, go to the "Search for Patients" section.
+4. Enter the patient's electronic medical record number in the search field and click on the "Search" button.( image 1 )
 
-5. Enter the patient's electronic medical record number in the search field and click on the "Search" button.
+5. Select "Add the medication for the patient " to be able to add ( image 2 )
 
-6. Add the medication for the patient.
+6. In the next page, you would be able to see the patient information and add the treatment for him ( image 3 )
 
 
 ### Result
@@ -79,5 +83,8 @@ The pharmacist can add medication for the patient and provide accurate informati
 
 (Add medicine)
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/92007BF5-AC75-490C-B22E-64FFDAC482D7.jpeg) 
+
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/pad.png)
+
 Through these steps you can search for the patient and  add pharmacy results.
