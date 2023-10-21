@@ -190,3 +190,11 @@ After implementing the previous steps you will have your EHR created in the syst
 | national ID number  | 1122168709  |
 | password  | ********** |
 | Authentication code  | **** |
+
+
+
+
+
+
+-----------------------
+# 
