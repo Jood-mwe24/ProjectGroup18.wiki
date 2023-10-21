@@ -15,7 +15,7 @@ This task will help you view the laboratory test data
 
 ### Steps 
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/92CD76D7-41C2-4807-B33D-478F7AA4E987.jpeg)
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/0A33C7A7-5E5F-439C-A4BE-FFB4E4661B28.jpeg)
 
 (This image shows the display steps)
 
