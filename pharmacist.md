@@ -76,17 +76,7 @@ The pharmacist can add medication for the patient and provide accurate informati
 
 ### example
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/1EF6405B-C1EF-4692-9380-654CFD5AED62.jpeg)
+(Add medicine)
 
-
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/21425796-2F32-4237-98CB-9213A5FD1421.jpeg)
-
-
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/80FD08F8-758F-4A3D-86A7-31FDC85C78B6.jpeg)
-
-
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/1D3D556B-7670-4462-9B80-1FA9E96A22B9.jpeg)
-
-
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/5BB4C56D-A4A1-432D-AE16-28162770CBA1.jpeg)
-
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/92007BF5-AC75-490C-B22E-64FFDAC482D7.jpeg) 
+Through these steps you can search for the patient and  add pharmacy results.
