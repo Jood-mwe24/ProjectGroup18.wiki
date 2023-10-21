@@ -4,7 +4,7 @@
 
 |Name of the page  |  Number of the page |
 |---|---|
-|[The menu of the Mason Software Documentation]|[1]|
+|[The menu of the Mason Software Documentation](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason)|[1](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Mason)|
 |[What is MASON ?](https://github.com/Jood-mwe24/ProjectGroup18/wiki/What-is-MASON-%3F) |[2](https://github.com/Jood-mwe24/ProjectGroup18/wiki/What-is-MASON-%3F)| 
 |[Patient page](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient) |[3](https://github.com/Jood-mwe24/ProjectGroup18/wiki/patient)|
 |[Doctor page](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor)  |[4](https://github.com/Jood-mwe24/ProjectGroup18/wiki/Doctor)|
