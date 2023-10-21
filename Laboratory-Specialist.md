@@ -49,6 +49,7 @@ You will need to log in from the home page as well as the patient's health recor
 
 ### result
 
+This task will help you add the laboratory.
 
 
 ### example 
