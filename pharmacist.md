@@ -63,7 +63,8 @@ This task will help you add medication for the patient.
 
 
 ### Requirements
-You will need to log in from the homepage as well as the patient's electronic medical record number.
+
+You will need to log in from the home page, and the patient's ID number.
 
 
 ### Steps
