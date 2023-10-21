@@ -13,16 +13,15 @@ This Task Will explain how to could the patient create an EHR .
 This image will show the interfaces that appears when logged in for the patient 
 
 ### steps
-1. After logging in the first page would appear would be the Home Page 
-2. Press on the subtitle "Create EHR " 
+1. After logging in the first page would appear would be the Home Page ( image 1 )
+2. Press on the subtitle "Create EHR " ( image 2 )
 
 
 ### result
 
-After implementing the previous steps you will have your EHR created in the system. That can be easily transferred.
+After implementing the previous steps you will have your EHR created in the system. That can be easily transferred.( image 2 )
 
 ### example
-
 
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/create%20EHR.png)
@@ -34,17 +33,11 @@ The image on the top shows an example of a patient's EHR page that has been crea
 
 ### summary 
 
-This Task will display your existed EHR 
+This Task will display your existed EHR including (Research Participation screen , My Account screen )
 
-### prerequiestes 
+### prerequisite 
 
-patient information : 
-1.Name
-2.National ID number
-3.Phone number
-4.email
-5.password
-6.Account in Mason 
+[prerequisite Create EHR ](
 
 ### steps
 1. open the Log in page.
