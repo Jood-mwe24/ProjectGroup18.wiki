@@ -21,8 +21,8 @@ This image displays the interfaces for the Nurse when Viewing the EHR medical da
 
 
 1. After logging in "search Patient" will be displayed ( image 1)
-4. Enter the patient PNID, then click "search" ( image 2 )
-5. Press on "View medical Data and vital signs " on sublist of the page ( image 3 )
+2. Enter the patient PNID, then click "search" ( image 2 )
+3. Press on "View medical Data and vital signs " on sublist of the page ( image 3 )
 
 
 ### result
@@ -51,13 +51,15 @@ This task will help you add the practical medical data and vital signs data to t
 ### steps
 (add medical data and vital signs )
 
-![WhatsApp Image 2023-10-21 at 15 02 44_a43d11d1](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/34ca97e9-c054-4bc6-9ef7-25895972867a)
-1. Click on healthcare provider log in to view the log in page ( image 1 )
-2. Enter your own log in data ( image 2 )
-3. Click on "Log in"
-4. Enter the patient PNID, then click "search" ( image 3 )
-5. Press on "add medical Data and vital signs " on sublist of the page ( image 4 )
-6. Press the type of medical data and vital signs.
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/Nurse%202.png)
+
+This image shows the interfaces of the Nurse Adding vital signs
+
+1.After logging in the "search patient " will appear ( image 1)
+2. Enter the patient PNID, then click "search" ( image 2 )
+3. Press on "add medical Data and vital signs " on sublist of the page ( image 3 )
+4. Press the type of medical data and vital signs. ( image 3 )
 
 
 ### result
