@@ -12,17 +12,16 @@ This task will help the radiologist to view radiology data for a specific patien
 
 ### steps
 
-![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/radiologist%20data%20view.png)
 
-1. Click on healthcare provider log in to view the log in page ( image 1 )
-2. Enter your own log in data ( image 2 )
-3. Click on "Log in"
-4. Enter the patient PNID, then click "search" ( image 3 )
-5. Press on "View Radiology Data" on sublist of the page ( image 4 )
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/radiologist%20pic.png)
+
+1. After logging in the "search patient" page ( image 1 )
+2. Enter the patient PNID, then click "search" ( image 2)
+3. Press on "View Radiology Data" on sublist of the page ( image 3)
 
 
 ### result
-The radiology page of the patient will be viewed ( image 5 )
+The radiology page of the patient will be viewed ( image 4 )
 
 ### example
 
