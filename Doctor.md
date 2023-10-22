@@ -16,6 +16,8 @@ this task shows how a doctor will view a patient’s medical data.
 
 ![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/Doctor.png)
 
+This image displays the interface when the doctor view the medical data
+
 1. After logging in the "reach patient" screen will display ( image 1 )
 2. Enter the patient PNID, then click "search" ( image 2)
 3. Press on "View medical Data" on sublist of the page ( image 3)
@@ -53,14 +55,15 @@ This task will help you add the practical medical data to the patient
 ### Steps
 (add medical data )
 
-![WhatsApp Image 2023-10-21 at 15 02 46_80cd2722](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/17248f02-f763-4b0d-a45d-2193eae37530)
 
-1. Click on healthcare provider log in to view the log in page ( image 1 )
-2. Enter your own log in data ( image 2 )
-3. Click on "Log in"
-4. Enter the patient PNID, then click "search" ( image 3 )
-5. Press on "add medical Data" on sublist of the page ( image 4 )
-6. Press the type of medical data
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/Doctor%202.png)
+
+This image displays the addition of the data in the doctor's interface
+
+1. After logging in the "search patient" page will appear ( image 1)
+4. Enter the patient PNID, then click "search" ( image 2 )
+5. Press on "add medical Data" on sublist of the page ( image 3)
+6. Press the type of medical data ( image 3 )
 
 ### result
 The doctor can add  the patient's medical data with the exact information used.
