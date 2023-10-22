@@ -30,10 +30,8 @@ The radiology page of the patient will be viewed ( image 3 )
 | date | 2021-3-30 |
 | radiology number| st-6015 |
 | doctor name | asrar aljuhani |
-| image | (upload the image of the radiology) |
-| state | accepted |
 | result | not clear the lung |
-| view | (click at the bottom view) |
+| view | (click at the bottom view the radiology) |
 
 
 
