@@ -21,7 +21,7 @@ This task will help the radiologist to view radiology data for a specific patien
 
 
 ### result
-The radiology page of the patient will be viewed ( image 4 )
+The radiology page of the patient will be viewed ( image 3 )
 
 ### example
 
