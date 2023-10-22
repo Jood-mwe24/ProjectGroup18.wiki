@@ -13,12 +13,12 @@ this task shows how a doctor will view a patient’s medical data.
 ### steps
 (view medical data )
 
-![WhatsApp Image 2023-10-21 at 15 02 46_c457b208](https://github.com/Jood-mwe24/ProjectGroup18/assets/120271653/e009807f-0927-4142-9da2-6fc923e72d69)
-1. Click on healthcare provider log in to view the log in page ( image 1 )
-2. Enter your own log in data ( image 2 )
-3. Click on "Log in"
-4. Enter the patient PNID, then click "search" ( image 3 )
-5. Press on "View medical Data" on sublist of the page ( image 4 )
+
+![image](https://github.com/Jood-mwe24/ProjectGroup18/blob/main/Doctor.png)
+
+1. After logging in the "reach patient" screen will display ( image 1 )
+2. Enter the patient PNID, then click "search" ( image 2)
+3. Press on "View medical Data" on sublist of the page ( image 3)
 
 
 ### result
