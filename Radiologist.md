@@ -25,6 +25,18 @@ The radiology page of the patient will be viewed ( image 3 )
 
 ### example
 
+| what you will see | how you enter |
+| ------------- | ------------- |
+| date | 2021-3-30 |
+| radiology number| st-6015 |
+| doctor name | asrar aljuhani |
+| image | (upload the image of the radiology) |
+| state | accepted |
+| result | not clear the lung |
+| view | (click at the bottom view) |
+
+
+
 
 # Add Radiology Data
 
